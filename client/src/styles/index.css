@@ -1,0 +1,40 @@
+:root {
+  --bg-color: #1a1a2e;
+  --card-bg: #16213e;
+  --accent: #0f3460;
+  --highlight: #e94560;
+  --text-main: #ffffff;
+  --text-dim: #a0a0a0;
+  
+  --card-width: 100px;
+  --card-height: 140px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow: hidden; /* Prevent scrolling in game */
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: bold;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+}
